@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MyDirectXProject/MyDirectXProject.vcxproj" Id="fd4f507b-5b76-49f1-9a88-3df713081543" />
+</Solution>
